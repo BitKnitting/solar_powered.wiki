@@ -8,6 +8,62 @@ The different energy use states I see the Chomp Stopper being in include:
 * sitting around.
 ## Test Setup
 To figure out the amount of energy used, I need to measure how much current is drawn.  An essential tool for this exploration is [Adafruit’s nifty INA219 Current Sensor Breakout](https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout).
+## Power used by Itsy Bitsy
+with  
+```
+dot = adafruit_dotstar.DotStar(board.APA102_SCK, board.APA102_MOSI, 1, brightness=0.5)
+dot[0]=255,255,255
+Bus Voltage:   5.00 V
+Shunt Voltage: 0.92 mV
+Load Voltage:  5.00 V
+Current:       20.10 mA
+
+Bus Voltage:   5.00 V
+Shunt Voltage: 0.91 mV
+Load Voltage:  5.00 V
+Current:       35.00 mA
+
+Bus Voltage:   4.98 V
+Shunt Voltage: 0.91 mV
+Load Voltage:  4.98 V
+Current:       30.20 mA
+
+Bus Voltage:   4.93 V
+Shunt Voltage: 0.91 mV
+Load Voltage:  4.93 V
+Current:       9.60 mA
+
+Bus Voltage:   4.95 V
+Shunt Voltage: 1.94 mV
+Load Voltage:  4.95 V
+Current:       9.00 mA
+
+Bus Voltage:   5.00 V
+Shunt Voltage: 3.48 mV
+Load Voltage:  5.00 V
+Current:       8.70 mA
+
+Bus Voltage:   5.00 V
+Shunt Voltage: 1.52 mV
+Load Voltage:  5.00 V
+Current:       8.70 mA
+
+Bus Voltage:   4.94 V
+Shunt Voltage: 1.35 mV
+Load Voltage:  4.94 V
+Current:       9.10 mA
+
+Bus Voltage:   5.00 V
+Shunt Voltage: 3.50 mV
+Load Voltage:  5.00 V
+Current:       34.20 mA
+
+Bus Voltage:   5.00 V
+Shunt Voltage: 1.62 mV
+Load Voltage:  5.00 V
+Current:       24.40 mA
+```
+
 ### Power Needed to Run The Motion Detector
 ```
 Bus voltage: 4.152 V
