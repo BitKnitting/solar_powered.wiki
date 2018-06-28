@@ -8,4 +8,18 @@ The different energy use states I see the Chomp Stopper being in include:
 * sitting around.
 ## Test Setup
 To figure out the amount of energy used, I need to measure how much current is drawn.  An essential tool for this exploration is [Adafruit’s nifty INA219 Current Sensor Breakout](https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout).
+### Power Needed to Run The Motion Detector
+```
+Bus voltage: 4.152 V
+Shunt voltage: 0.00019 mV
+Current: 1.9 mA
 
+Bus voltage: 4.156 V
+Shunt voltage: 0.0002 mV
+Current: 2.0 mA
+
+Bus voltage: 4.156 V
+Shunt voltage: 0.00019 mV
+Current: 2.2 mA
+```
+P = I*V = .002 * 4.156 = .008312W
