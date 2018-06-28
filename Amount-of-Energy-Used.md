@@ -12,6 +12,14 @@ To figure out the amount of energy used, I need to measure how much current is d
 with  
 ```
 dot = adafruit_dotstar.DotStar(board.APA102_SCK, board.APA102_MOSI, 1, brightness=0.5)
+
+***
+
+dot[0] = 0,0,0
+Current ~ 9mA
+Load Voltage = 5V
+Power used = .009*5 = .045W
+***
 dot[0]=255,255,255
 Bus Voltage:   5.00 V
 Shunt Voltage: 0.92 mV
