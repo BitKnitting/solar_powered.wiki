@@ -1,6 +1,16 @@
-I don't have a great feel on how "big" a solar cell I need for my outdoor projects.  Do I need a solar cell that is more voltage than what I am trying to charge, but is there a "best" voltage size?  Is there a "best" power size?  
+What characteristics of a solar cell would be best to recharge our batteries?  To answer that, we're going to measure the amount of power consumed by one of my recent projects - [the Chomp Stopper](https://github.com/BitKnitting/chomp_stopper/wiki).  This little beauty detects the movement of a rabbit and then sends a bark WAV through a mono speaker.  
+<p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vQSl5irlDEVjao9IaGlCc_GTg-nH6AIht8w_EGb2SYRHk4d9lF-wokDe0HHOuxO-bp2wPCRTMXiNzW3/pub?w=555&amp;h=331" alt="text" ></p>   
+  
+I'm thinking about using an 18650 battery as the power source.  The activities the Chomp Stomper does include:
+* Doing nothing (the majority of the time).
+* Detecting motion (around 3 - 10 times per day for about 2 seconds).
+* Playing back a wav file (the same number of times motion is detected.  Playback for 5 seconds).  
+# Energy Consumption 
+Energy, power - what's the difference?  
 
-To get a better feel, I'm evaluating how much energy I need for another one of my projects, [the Chomp Stopper](https://github.com/BitKnitting/chomp_stopper/wiki).  This little beauty detects the movement of a rabbit and then sends a bark WAV through a mono speaker.  
+An essential tool for this exploration is [Adafruit’s nifty INA219 Current Sensor Breakout](https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout).  I "blinged" my breakout board out to detect current flowing through the USB's cable.  This way, I can measure everyone's energy needs.
+
+To get a better feel, I'm evaluating how much energy I need for another one of my projects, 
 # Amount of Energy Used
 The different energy use states I see the Chomp Stopper being in include:
 * detecting motion.
