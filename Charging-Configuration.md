@@ -1,0 +1,1 @@
+The charging configuration consists of a
