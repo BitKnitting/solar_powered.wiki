@@ -12,6 +12,22 @@ We'll be using an Itsy Bitsy connected through it's USB port. The USB cable has 
 ### Idle
 #### Not Low Power 
 Chips like the m0 used in the Itsy Bitsy have low power modes that can be turned on when the Itsy Bitsy is not doing anything.  This initial test ignores this.
+##### Arduino script
+```  
+void setup() {
+  // put your setup code here, to run once:
+
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+
+}  
+******************************************
+Voltage: 4.98V | Current: 12.60 mA | Power: 0.06 W
+
+```
+
   
 I'm thinking about using an 18650 battery as the power source.  The activities the Chomp Stomper does include:
 * Doing nothing (the majority of the time).
