@@ -5,7 +5,7 @@ How Much energy is consumed within a day?
 ## The Chomp Stomper
 [The Chomp Stopper](https://github.com/BitKnitting/chomp_stopper/wiki) detects the movement of a rabbit and then sends a bark WAV through a mono speaker.  
 <p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vQSl5irlDEVjao9IaGlCc_GTg-nH6AIht8w_EGb2SYRHk4d9lF-wokDe0HHOuxO-bp2wPCRTMXiNzW3/pub?w=555&amp;h=331" alt="text" ></p>   
-Seems that most engineers refer to activities as the load on the circuit.
+Activities are more often referred to by engineers as the load on the circuit.
 ### Components
 The  
   
