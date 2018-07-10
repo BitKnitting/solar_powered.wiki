@@ -9,8 +9,20 @@ Activities are more often referred to by engineers as the load on the circuit.
 ### Test Config
 We'll be using an Itsy Bitsy connected through it's USB port. The USB cable has been modified to insert Adafruit's current sensor.
 
-### Idle
-#### Not Low Power 
+### Idle 
+#### With All the Extras
+The Itsy Bitsy is made up of many components.  
+  
+```
+******************************************
+Voltage: 4.98V | Current: 12.60 mA | Power: 0.06 W
+```
+#### Without the Extras
+Things turned off:
+* DotStar Micro LED (APA102-2020)
+
+
+ 
 Chips like the m0 used in the Itsy Bitsy have low power modes that can be turned on when the Itsy Bitsy is not doing anything.  This initial test ignores this.
 ##### Arduino script
 ```  
@@ -23,8 +35,7 @@ void loop() {
   // put your main code here, to run repeatedly:
 
 }  
-******************************************
-Voltage: 4.98V | Current: 12.60 mA | Power: 0.06 W
+
 
 ```
 
