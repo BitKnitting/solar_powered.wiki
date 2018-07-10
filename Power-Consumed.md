@@ -1,5 +1,13 @@
-What characteristics of a solar cell would be best to recharge our batteries?  To answer that, we're going to measure the amount of power consumed by one of my recent projects - [the Chomp Stopper](https://github.com/BitKnitting/chomp_stopper/wiki).  This little beauty detects the movement of a rabbit and then sends a bark WAV through a mono speaker.  
+I have three outdoor garden helper devices.  
+# The Question
+How Much energy is consumed within a day?
+# The Answer
+## The Chomp Stomper
+[The Chomp Stopper](https://github.com/BitKnitting/chomp_stopper/wiki) detects the movement of a rabbit and then sends a bark WAV through a mono speaker.  
 <p align="center"><img src="https://docs.google.com/drawings/d/e/2PACX-1vQSl5irlDEVjao9IaGlCc_GTg-nH6AIht8w_EGb2SYRHk4d9lF-wokDe0HHOuxO-bp2wPCRTMXiNzW3/pub?w=555&amp;h=331" alt="text" ></p>   
+Seems that most engineers refer to activities as the load on the circuit.
+### Components
+The  
   
 I'm thinking about using an 18650 battery as the power source.  The activities the Chomp Stomper does include:
 * Doing nothing (the majority of the time).
