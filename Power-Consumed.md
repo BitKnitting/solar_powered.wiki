@@ -20,6 +20,7 @@ Voltage: 4.98V | Current: 12.60 mA | Power: 0.06 W
 #### Without the Extras
 Things turned off:
 * DotStar Micro LED (APA102-2020)
+To turn off the DotStar, I set pins 40 and 41 to LOW.  This is because [Adafruit's itsy bitsy learning guide](https://learn.adafruit.com/introducing-itsy-bitsy-m0/pinouts#spi-flash-and-dotstar) said: "_The DotStar is connected to pin #40 (clock) and #41 (data) in Arduino..._"
 
 
  
